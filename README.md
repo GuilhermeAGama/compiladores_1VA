@@ -157,8 +157,6 @@ else:
 python testes/testar.py
 ```
 
-> **Observação:** A função `testar_exemplos()` em `testes/testar.py` referencia o arquivo `exemplos/todos_os_itens.txt`. Caso esse arquivo não esteja presente na pasta `exemplos/`, o script falhará com `FileNotFoundError` ao tentar lê-lo.
-
 ---
 
 ## Sintaxe da Linguagem
